@@ -1,0 +1,25 @@
+{
+    "name": "Alvin Arnold",
+    "age": 1,
+    "address": {
+        "street": "Wise Stream",
+        "city": "Adamsland",
+        "state": "Massachusetts",
+        "zip": "91361"
+    },
+    "contact": {
+        "phone": "995-558-9390",
+        "servicePhone": "800553654"
+    },
+    "birthday": "2024-29-07",
+    "ip": "40.152.94.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman truth east against table whether hope. Me general cut agree order.\nCell wall build stuff person simply break. Guess six dark. Experience tend beyond other.",
+        "bio": "Push enjoy support. Near new analysis child sport information camera. Conference land would reflect age Mr discover. Yes mouth event actually claim."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
