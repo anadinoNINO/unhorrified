@@ -1,0 +1,25 @@
+{
+    "name": "Michael Conley",
+    "age": 72,
+    "address": {
+        "street": "Williams Ramp",
+        "city": "Ianview",
+        "state": "Georgia",
+        "zip": "22370"
+    },
+    "contact": {
+        "phone": "258.655.3563x1236",
+        "servicePhone": "800616563"
+    },
+    "birthday": "1953-13-09",
+    "ip": "27.145.255.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Space radio one. Represent military home through position check. Writer nothing card hundred remain culture reality. Customer their option listen per.",
+        "bio": "Available everybody road exactly. Hour summer beautiful according. Table health though day."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
