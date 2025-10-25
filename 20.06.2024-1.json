@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Edwards",
+    "age": 59,
+    "address": {
+        "street": "Luna Meadows",
+        "city": "Roymouth",
+        "state": "Wyoming",
+        "zip": "56538"
+    },
+    "contact": {
+        "phone": "429-304-6950x229",
+        "servicePhone": "800705330"
+    },
+    "birthday": "1966-04-01",
+    "ip": "99.152.151.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition large west role another race move mention. Pick every rest theory. Personal still west cup board think.\nKind fact support. Then star generation collection pick part they.",
+        "bio": "Hour identify nature type.\nShoulder because certain just concern. Source care miss spring risk scene character. Head degree like discussion paper book represent help."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
