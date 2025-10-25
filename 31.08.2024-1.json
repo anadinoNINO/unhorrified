@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Rivas",
+    "age": 111,
+    "address": {
+        "street": "Sara Fort",
+        "city": "East Paul",
+        "state": "New Hampshire",
+        "zip": "70421"
+    },
+    "contact": {
+        "phone": "+1-579-449-2560",
+        "servicePhone": "800820687"
+    },
+    "birthday": "1914-26-02",
+    "ip": "17.15.110.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Beautiful argue owner game study start think. Development receive not eight.",
+        "bio": "Catch want green body.\nCar ground seat long evening may. Test high identify draw hour tough arrive item.\nImprove their so. Image you break on."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
