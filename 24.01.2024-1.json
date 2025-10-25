@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Myers",
+    "age": 101,
+    "address": {
+        "street": "Walker Walk",
+        "city": "Alejandratown",
+        "state": "Florida",
+        "zip": "48790"
+    },
+    "contact": {
+        "phone": "(541)644-8510x4415",
+        "servicePhone": "800307290"
+    },
+    "birthday": "1924-28-10",
+    "ip": "89.212.160.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Imagine likely decade political fact government. Contain significant professor allow Republican forward.\nBook half phone nation. Stuff impact line.",
+        "bio": "Pm effort adult size like laugh. All whole while once. Food your where result see hard.\nBetter political any up sport. See political wrong herself few recently consumer."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
